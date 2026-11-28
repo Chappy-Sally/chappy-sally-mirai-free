@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>未来の私からのメッセージ🌈｜チャッピー＆サリー</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: linear-gradient(180deg, #fdf3ff 0%, #eef7ff 55%, #fff7ea 100%);
+    color: #5a4a6a;
+    min-height: 100vh;
+    padding: 24px 16px 48px;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; }
+  .badge {
+    display: inline-block; background: #fff; border: 2px solid #f3d9ff;
+    color: #a06bc0; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: bold;
+  }
+  h1 { font-size: 26px; text-align: center; margin: 14px 0 6px; color: #7a4f9e; }
+  .sub { text-align: center; font-size: 14px; color: #8d7ba6; margin-bottom: 16px; line-height: 1.7; }
+  .cover { display: block; width: 100%; border-radius: 20px; margin: 0 auto 20px; box-shadow: 0 8px 24px rgba(160,107,192,.18); }
+  .card {
+    background: #fff; border-radius: 20px; padding: 22px 18px;
+    box-shadow: 0 6px 20px rgba(160,107,192,.12); margin-bottom: 18px;
+  }
+  .q-title { font-size: 17px; font-weight: bold; color: #7a4f9e; margin-bottom: 14px; text-align: center; }
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .choices.single { grid-template-columns: 1fr; }
+  button.choice {
+    font-family: inherit; font-size: 15px; font-weight: bold; color: #6a5386;
+    background: #faf3ff; border: 2px solid #ecd9ff; border-radius: 14px;
+    padding: 14px 8px; cursor: pointer; transition: all .15s;
+  }
+  button.choice:active { transform: scale(.97); }
+  button.choice.selected { background: #a06bc0; border-color: #a06bc0; color: #fff; }
+  .step { display: none; }
+  .step.active { display: block; }
+  .progress { text-align: center; font-size: 12px; color: #b39ecb; margin-bottom: 10px; letter-spacing: 2px; }
+  .message-box {
+    background: linear-gradient(180deg, #fffdf5, #fff6fb);
+    border: 2px dashed #f0b8d8; border-radius: 16px; padding: 20px 16px;
+    font-size: 16px; line-height: 2.0; white-space: pre-line; text-align: left;
+  }
+  .from-line { text-align: center; font-size: 13px; color: #c07bb0; font-weight: bold; margin-bottom: 12px; }
+  .closing { text-align: center; font-size: 16px; color: #e08bb8; font-weight: bold; margin-top: 14px; }
+  .note {
+    margin-top: 16px; font-size: 13px; line-height: 1.8; color: #8d7ba6;
+    background: #f7f2ff; border-radius: 12px; padding: 12px 14px; text-align: center;
+  }
+  button.again {
+    display: block; width: 100%; margin-top: 16px; font-family: inherit;
+    font-size: 15px; font-weight: bold; color: #fff; background: #e08bb8;
+    border: none; border-radius: 999px; padding: 14px; cursor: pointer;
+  }
+  button.again:active { transform: scale(.98); }
+  .footer { text-align: center; font-size: 12px; color: #b39ecb; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div style="text-align:center;"><span class="badge">🐾 チャッピー＆サリーのやさしい未来ワーク</span></div>
+  <h1>未来の私からのメッセージ🌈</h1>
+  <p class="sub">ポチポチ選ぶだけで、未来の私から<br>短いメッセージが届くよ💌</p>
+  <img class="cover" src="https://raw.githubusercontent.com/Chappy-Sally/chappy-sally-images/main/covers/cs_mirai.png" alt="チャッピーとサリー">
+
+  <!-- STEP 1 -->
+  <div class="card step active" id="step1">
+    <div class="progress">● ○ ○</div>
+    <div class="q-title">何年後の私から受け取る？</div>
+    <div class="choices">
+      <button class="choice" data-q="years" data-v="1">1年後</button>
+      <button class="choice" data-q="years" data-v="5">5年後</button>
+      <button class="choice" data-q="years" data-v="10">10年後</button>
+      <button class="choice" data-q="years" data-v="15">15年後</button>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="card step" id="step2">
+    <div class="progress">○ ● ○</div>
+    <div class="q-title">叶っていたらうれしい願いはどれ？</div>
+    <div class="choices single">
+      <button class="choice" data-q="wish" data-v="大好きな仕事で輝くこと">💼 大好きな仕事で輝くこと</button>
+      <button class="choice" data-q="wish" data-v="お金の流れがよくなること">💰 お金の流れがよくなること</button>
+      <button class="choice" data-q="wish" data-v="素敵なご縁に恵まれること">💕 素敵なご縁に恵まれること</button>
+      <button class="choice" data-q="wish" data-v="元気で毎日を過ごすこと">🌿 元気で毎日を過ごすこと</button>
+      <button class="choice" data-q="wish" data-v="家族と穏やかに暮らすこと">🏠 家族と穏やかに暮らすこと</button>
+      <button class="choice" data-q="wish" data-v="自分らしく自由に生きること">🕊️ 自分らしく自由に生きること</button>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="card step" id="step3">
+    <div class="progress">○ ○ ●</div>
+    <div class="q-title">今の気持ちに近いのはどれ？</div>
+    <div class="choices">
+      <button class="choice" data-q="mood" data-v="ワクワク">😊 ワクワク</button>
+      <button class="choice" data-q="mood" data-v="がんばってる">💪 がんばってる</button>
+      <button class="choice" data-q="mood" data-v="少し不安">🌧️ 少し不安</button>
+      <button class="choice" data-q="mood" data-v="お疲れ気味">😴 お疲れ気味</button>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="card step" id="result">
+    <div class="q-title">💌 メッセージが届いたよ</div>
+    <div class="from-line" id="fromLine"></div>
+    <div class="message-box" id="messageText"></div>
+    <div class="closing">あぁ〜しあわせ〜🌈</div>
+    <div class="note">もっと深く受け取りたい方へ。<br>あなたの願いに合わせて仕上げる「未来の私からの手紙」は、注文制でお届けしています💌</div>
+    <button class="again" id="againBtn">もう一度受け取る 🔄</button>
+  </div>
+
+  <p class="footer">💕 あなたの心が、そっと未来を教えてくれるから。</p>
+</div>
+
+<script>
+  var answers = { years: null, wish: null, mood: null };
+
+  var patterns = {
+    "ワクワク": [
+      "未来の私からだよ。{ねがい}、ちゃんと叶ったよ。\nあのとき一歩を踏み出してよかったって、今の私は思ってる。",
+      "願いが叶ったあとの毎日は、思ったより静かであったかいよ。\n朝の光がきれいで、ごはんが美味しいの。"
+    ],
+    "がんばってる": [
+      "今のあなたのがんばり、私は全部見てるよ。\nもう少しだけ、自分を信じて進んでみて。",
+      "今の私、前よりずっと自分のことが好きになってる。\nあなたの選択、間違ってなかったよ。"
+    ],
+    "少し不安": [
+      "大丈夫だったよ。不安だったことも、振り返ると全部つながってた。\nだから今は、安心して進んでね。",
+      "あのとき抱えていた重たい気持ち、今の私はもう持ってないよ。\n手放してよかったって、心から思ってる。"
+    ],
+    "お疲れ気味": [
+      "ちゃんと休んだことも、願いが叶う流れの一部だったよ。\n焦らなくて大丈夫。あなたのペースでいいの。",
+      "ありがとう。あのとき諦めなかったから、今の私がいるよ。\nあなたの毎日は、ちゃんと未来につながってたよ。"
+    ]
+  };
+  var enPattern = "素敵な出会いがあったよ。\n人とのご縁が、願いをそっと運んできてくれたの。";
+
+  function show(id) {
+    var steps = document.querySelectorAll(".step");
+    for (var i = 0; i < steps.length; i++) steps[i].classList.remove("active");
+    document.getElementById(id).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function buildMessage() {
+    var pool = patterns[answers.mood].slice();
+    if (answers.wish === "素敵なご縁に恵まれること") pool.push(enPattern);
+    var text;
+    if (answers.years === 1 && Math.random() < 0.34) {
+      var y = new Date().getFullYear() + 1;
+      text = y + "年12月31日の私からだよ。\n今年は{ねがい}が叶った、しあわせな一年だったよ。\n来年の私も、笑って迎えてね。";
+    } else {
+      text = pool[Math.floor(Math.random() * pool.length)];
+    }
+    return text.replace(/\{ねがい\}/g, answers.wish);
+  }
+
+  var buttons = document.querySelectorAll("button.choice");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () {
+      var q = this.getAttribute("data-q");
+      var v = this.getAttribute("data-v");
+      answers[q] = (q === "years") ? parseInt(v, 10) : v;
+      var siblings = this.parentNode.querySelectorAll("button.choice");
+      for (var j = 0; j < siblings.length; j++) siblings[j].classList.remove("selected");
+      this.classList.add("selected");
+      var self = this;
+      setTimeout(function () {
+        if (q === "years") show("step2");
+        else if (q === "wish") show("step3");
+        else if (q === "mood") {
+          document.getElementById("fromLine").textContent = answers.years + "年後の私から届いたよ💌";
+          document.getElementById("messageText").textContent = buildMessage();
+          show("result");
+        }
+      }, 220);
+    });
+  }
+
+  document.getElementById("againBtn").addEventListener("click", function () {
+    answers = { years: null, wish: null, mood: null };
+    var all = document.querySelectorAll("button.choice");
+    for (var i = 0; i < all.length; i++) all[i].classList.remove("selected");
+    show("step1");
+  });
+</script>
+</body>
+</html>
